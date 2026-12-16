@@ -32,8 +32,8 @@ let package = Package(
         // MARK: - MeetingDoctorsSDK
         .binaryTarget(
             name: "MeetingDoctorsSDK",
-            url: "https://sdk-download.meetingdoctors.com/iOS/MeetingDoctorsSDK/11.8.1/MeetingDoctorsSDK.xcframework.zip",
-            checksum: "4b8e42d88d7f8762da4d46da629e1ab31a1adb359023d73a6be245eef4f9ccd3"
+            url: "https://sdk-download.meetingdoctors.com/iOS/MeetingDoctorsSDK/11.6.6/MeetingDoctorsSDK.xcframework.zip",
+            checksum: "b58fcf6ac8db8f774a131c06acfb1e97a4b8c7fd8d820e9850e2e14d8eddf108"
         ),
         .target(
             name: "MeetingDoctorsSDKWrapper",
@@ -45,8 +45,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "MeetingDoctorsSDK_Dynamic",
-            url: "https://sdk-download.meetingdoctors.com/iOS/MeetingDoctorsSDK/11.8.1/MeetingDoctorsSDK_Dynamic.xcframework.zip",
-            checksum: "16a0622180177425b00e22d7b099187074a20e9d41942aff050460645cc155b0"
+            url: "https://sdk-download.meetingdoctors.com/iOS/MeetingDoctorsSDK/11.6.6/MeetingDoctorsSDK_Dynamic.xcframework.zip",
+            checksum: "88d71021ca1b348b97aabab9555f6b5fb003b5927c797bf62378c46a13935332"
         ),
         .target(
             name: "MeetingDoctorsSDKDynamicWrapper",
@@ -58,8 +58,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "MeetingDoctorsSDK_NoAnalytics",
-            url: "https://sdk-download.meetingdoctors.com/iOS/MeetingDoctorsSDK/11.8.1/MeetingDoctorsSDK_NoAnalytics.xcframework.zip",
-            checksum: "af8dde68eb2180e707fbff39d7f9a6fba1d91fd582b8a21d860779dc0159121f"
+            url: "https://sdk-download.meetingdoctors.com/iOS/MeetingDoctorsSDK/11.6.6/MeetingDoctorsSDK_NoAnalytics.xcframework.zip",
+            checksum: "d043b1c14d80b70744812eefebdb9890a4628617b01c0e47314a760a412e6405"
         ),
         .target(
             name: "MeetingDoctorsSDKNoAnalyticsWrapper",
